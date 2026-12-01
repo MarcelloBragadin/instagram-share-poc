@@ -12,7 +12,7 @@ export const INSTAGRAM_CREATE_STORY = 'https://www.instagram.com/create/story'
 export const INSTAGRAM_WEB = 'https://www.instagram.com/'
 
 export const POST = {
-  title: 'Spring Collection 2027',
-  subtitle: 'Discover the new lineup',
+  title: 'Instagram share test',
+  subtitle: 'this is just a test',
   fileName: 'share-story.png',
 }
